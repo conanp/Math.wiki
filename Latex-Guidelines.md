@@ -1,3 +1,5 @@
+The following are so that we keep everything looking consistent. This will ensure that everything is structured the same and we don't have any pieces of text sticking out like a sore thumb. 
+
 1) Make sure to have the following in your preamble. 
 \usepackage[shortlabels]{enumitem}
 \usepackage[margin=2cm]{geometry}
