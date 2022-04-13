@@ -3,7 +3,7 @@ The wiki here serves as a collection of guides related to contributing to the te
 
 You can navigate through the pages through the links in one of the sidebars on the right.
 
-For suggestions, tips, or anything related to this wiki, please contact Conan or Genin in **[the Homework Helpers discord server](discord.gg/homeworkhelp)**, to suggest any changes.
+For suggestions, tips, or anything related to this wiki, please contact Conan or Genin in the **[Homework Helpers](discord.gg/homeworkhelp)** discord server, to suggest any changes.
 
 If you wish to contribute, please view our **[latex guidelines](https://github.com/conanp/Math/wiki/Latex-Guidelines)** beforehand.
 
