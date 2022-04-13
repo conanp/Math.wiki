@@ -5,5 +5,5 @@ You can navigate through the pages through the links in one of the sidebars on t
 
 For suggestions, tips, or anything related to this wiki, please contact Conan or Genin in **[the Homework Helpers discord server](discord.gg/homeworkhelp)**, to suggest any changes.
 
-If you wish to contribute, please view our **[contribution guide](https://www.youtube.com/watch?v=dQw4w9WgXcQ)** beforehand.
+If you wish to contribute, please view our **[contribution guide](https://github.com/conanp/Math/wiki/Contribution-Guide)** beforehand.
 
