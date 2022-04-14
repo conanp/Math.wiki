@@ -7,6 +7,8 @@
 6. Derivatives with Polar Coordinates
 7. Integrals with Polar Coordinates
 8. Arc Length and Surface Area with Polar Coordinates
+9. Cylindrical Coordinates
+10. Spherical Coordinates
 ## Chapter 10: Series and Sequences
 1. Basics of Sequences and Series
 2. Convergence and Divergence of Series
