@@ -12,11 +12,38 @@
 4. The Chain Rule
 5. Special Derivatives
 ## Chapter 4: Applications of Derivatives
-
+1. Relative Minima and Maxima
+2. Concavity and Absolute Maxima and Minima
+3. The Mean Value Theorem I
+4. L'Hopital's Rule and Indeterminate Forms
+5. Related Rates
+6. Optimization
+7. Distance, Velocity, and Acceleration I
 ## Chapter 5: Integrals
-
+1. Area and Riemann Sums
+2. Indefinite Integrals
+3. Integration by Substitution
+4. Definite Integrals
+5. The Fundamental Theorem of Calculus
+6. The Mean Value Theorem II
+7. Special Integrals
 ## Chapter 6: Applications of Integrals
-
+1. Area Between Two Curves
+2. Volumes: Disk and Washer Methods
+3. Volumes: Cylindrical Shells Method
+4. Arc Length
+5. Area of a Surface
+6. Distance, Velocity, and Acceleration II
+7. Additional Physics Applications
 ## Chapter 7: Techniques of Integration
-
+1. Integration by Parts
+2. Integrating Trigonometric Functions
+3. Trigonometric Substitutions
+4. Partial Fractions
+5. Simpson's Rule
+6. Improper Integrals
 ## Chapter 8: Differential Equations and Slope Fields
+1. Differential Equations Introduction
+2. Separation of Variables
+3. Slope Fields
+4. First-Order Differential Equations with Applications
