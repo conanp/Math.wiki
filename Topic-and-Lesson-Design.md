@@ -10,6 +10,7 @@ In this guide, "subject topics" will be referred to like course names that one w
 * Linear Algebra
 * Real Analysis
 * Discrete Math
+* Probability and Statistics
 Chapters topics will be provided in an ordered list for each of these subject topics to stay organized and to try to not steer off the rails of that subject topic.
 
 ## Chapter Topics
