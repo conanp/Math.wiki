@@ -11,6 +11,8 @@
 3. The Product and Quotient Rules
 4. The Chain Rule
 5. Special Derivatives
+6. Implicit Differentiation
+7. Logarithmic Differentiation
 ## Chapter 4: Applications of Derivatives
 1. Relative Minima and Maxima
 2. Concavity and Absolute Maxima and Minima
@@ -19,6 +21,7 @@
 5. Related Rates
 6. Optimization
 7. Distance, Velocity, and Acceleration I
+8. Newton's Method
 ## Chapter 5: Integrals
 1. Area and Riemann Sums
 2. Indefinite Integrals
