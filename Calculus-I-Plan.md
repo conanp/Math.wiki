@@ -6,7 +6,11 @@
 3. Continuity
 4. Continuity of Trigonometric Functions and the Squeeze Theorem
 ## Chapter 3: Derivatives
-
+1. Definition of a Derivative
+2. The Power Rule
+3. The Product and Quotient Rules
+4. The Chain Rule
+5. Special Derivatives
 ## Chapter 4: Applications of Derivatives
 
 ## Chapter 5: Integrals
