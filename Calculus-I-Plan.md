@@ -1,4 +1,10 @@
 ## Chapter 1: Introduction and Review of Functions
+1. Sets
+2. Functions
+3. Domain and Range
+4. Types of Functions
+5. Compositions
+6. Inverse Functions
 
 ## Chapter 2: Limits and Continuity
 1. Limits
