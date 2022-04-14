@@ -22,4 +22,10 @@ Leading with a intriguing statement or a proof isn't bad to introduce the chapte
 
 It is really important that you introduce a chapter well to keep the reader engaged and give them reason to want to learn more about it.
 
-## Subject Topic Design
+## Lesson Design
+This part of the guide will suggest ways to approach making a lesson in kind of a formulaic kind of way. Usually, a lesson follows a structure similar to this:
+* Introduction
+* Definition
+* Examples
+* Other lasting thoughts or repeat back to definition if another concept is introduced
+* Problems
