@@ -3,7 +3,7 @@ The wiki here serves as a collection of guides related to contributing to the te
 
 You can navigate through the pages through the links in one of the sidebars on the right.
 
-For suggestions, tips, or anything related to this wiki, please contact Conan or Genin in the **[Homework Helpers](discord.gg/homeworkhelp)** discord server, to suggest any changes.
+For suggestions, tips, or anything related to this wiki, please contact Conan or Genin in the **[Homework Helpers](https://discord.com/invite/homeworkhelp)** discord server, to suggest any changes.
 
 If you wish to contribute, here are the following pages of the wiki you should read beforehand.
 
