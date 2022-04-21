@@ -7,6 +7,8 @@ For suggestions, tips, or anything related to this wiki, please contact Conan or
 
 If you wish to contribute, here are the following pages of the wiki you should read beforehand.
 
+**[Guidelines and Rules](https://github.com/conanp/Math/wiki/Guidelines-and-Rules)**
+
 **[Latex Guidelines](https://github.com/conanp/Math/wiki/Latex-Guidelines)**
 
 **[Topic and Lesson Design](https://github.com/conanp/Math/wiki/Topic-and-Lesson-Design)**
